@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white dark:bg-slate-900 text-gray-900 dark:text-white transition-colors;
+}
+
+input:focus,
+button:focus,
+select:focus,
+textarea:focus {
+  @apply outline-none;
+}
+
+.gradient-primary {
+  @apply bg-gradient-to-r from-blue-500 via-blue-600 to-cyan-500;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md dark:bg-slate-800/80 border border-white/20 dark:border-slate-700/50;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-gray-200 dark:bg-slate-700 hover:bg-gray-300 dark:hover:bg-slate-600 rounded-lg font-medium transition-colors;
+}
+
+.card {
+  @apply bg-white dark:bg-slate-800 rounded-lg shadow-sm border border-gray-200 dark:border-slate-700;
+}
+
+.input-field {
+  @apply w-full px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-blue-500;
+}
